@@ -5,8 +5,6 @@ These integrations assume you have the [python SDK](https://github.com/csirtgadg
   $ pip install 'cifsdk>=5.0b1,<6.0'
   ```
 
-While CSIRT Gadgets **DOES NOT ENDORSE ANY of these projects or services**, we do our best to help bootstrap community integration. Please feel free to contribute integrations to the wiki!
-
 # Basic Output Formats
 ## Table
 ```bash
