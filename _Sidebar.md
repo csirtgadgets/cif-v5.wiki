@@ -6,6 +6,4 @@
 * [Development Guide](Development-Guide)
   * [Python SDK](https://github.com/csirtgadgets/cifvsdk-v5-py/wiki)
   * [REST API](REST-API)
-* [What Changed?](What's-Changed)
-* [Getting Involved](Getting-Involved)
 * [Home](Home)
