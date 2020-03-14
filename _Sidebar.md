@@ -4,6 +4,6 @@
   * [WDIS Integrations?](Where-do-I-start-with-Integrations)
   * [WDIS Confidence?](Where-do-I-start-Confidence)
 * [Development Guide](Development-Guide)
-  * [Python SDK](https://github.com/csirtgadgets/cifvsdk-v5-py/wiki)
+  * [Python SDK](https://github.com/csirtgadgets/cifsdk-v5-py/wiki)
   * [REST API](REST-API)
 * [Home](Home)
