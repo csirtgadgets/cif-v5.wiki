@@ -9,14 +9,7 @@
 * [What open source feeds come out of the box?](#what-open-source-feeds-come-out-of-the-box)
 
 ## Asking for help
-Getting value from the project? Support it!
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://csirtg.io/support)
-
- * [SEARCH THE MAILING LIST](https://groups.google.com/forum/?fromgroups#!forum/ci-framework), there's a lot of good info in there.
- * [log an issue](https://github.com/csirtgadgets/cif-v5/issues/new) -- be prepared to submit a pull request too if you don't have a [support subscription..](https://csirtg.io/support)
- * use something like [Github Gists](https://gist.github.com/) to paste the relevant information
- * *BE SURE TO OBFUSCATE SENSITIVE DATA*
+[Get Support](https://csirtg.io/support)
 
 ## Proxies
 Everything under the hood uses the [Python Requests](http://docs.python-requests.org/en/master/user/advanced/#proxies). This means you need to set the correct environmental var's for both `csirtg-fm` and the `cif` command to pick up your proxy. In the case of `csirtg-fm` it means adding `HTTPS_PROXY=example.org:8443` to your docker compose file.
