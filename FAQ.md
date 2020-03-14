@@ -4,7 +4,6 @@
 * [Why aren't queries working?](#query-failed)
 * [What is a Hunter | Enricher?](#what-is-a-hunter)
 * [Why are Hunters off by Default?](#hunters-off-by-default)
-* [Why is google.com in my feed?](#google-feed)
 * [DNS Warnings](#dns-warnings)
 * [What open source feeds come out of the box?](#what-open-source-feeds-come-out-of-the-box)
 
@@ -65,16 +64,6 @@ ref:
 
 ## Hunters off by default
 In the latest default install we're leaving those blank on purpose. We've had numerous issues over the years with new users who didn't quite understand what hunters (formally cif-worker) did, and why the default install wreaked havoc on their system (network traffic, cpu utilization, as hunters churned through messages).
-
-## Google Feed
-
-This happens when you're doing something like this:
-
-```
-$ cif --itype fqdn --tags malware
-```
-
-and missing the `--feed` flag. This flag applies a whitelist to the feed before it's sent back to your client. Retry with this flag.
 
 ## DNS Warnings
 * this can be an EC2-like instance, but be ware of the network activity coming from the box, it could be flagged as malicious, check with your provider's policies
