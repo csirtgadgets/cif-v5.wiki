@@ -1,6 +1,6 @@
 * [FAQ](FAQ)
 * [Working with csirtg-fm](https://github.com/csirtgadgets/csirtg-fm-v2/wiki)
-* [Working with custom threat feeds](Custom-threat-feeds)
+* [Custom threat feeds](Custom-threat-feeds)
 * [Feeds](Where-do-I-start-Feeds)
 * [Integrations](Where-do-I-start-with-Integrations)
 * [Confidence](Where-do-I-start-Confidence)
