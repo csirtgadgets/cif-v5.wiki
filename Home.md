@@ -7,7 +7,7 @@
 This you have the [python SDK](https://github.com/csirtgadgets/cifsdk-v5-py) successfully installed. Installing the python client is as easy as:
 
   ```bash
-  $ pip install 'cifsdk>=5.0b1,<6.0'
+  $ pip3 install 'cifsdk>=5.0b1,<6.0'
   ```
 
 # Basic Output Formats
