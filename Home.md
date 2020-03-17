@@ -1,5 +1,7 @@
 # Getting Started
 
+**Python3.6+ is required** (eg: Ubuntu 18 LTS, ..)
+
 ### [Need Help?](https://csirtg.io/support)
 
 This you have the [python SDK](https://github.com/csirtgadgets/cifsdk-v5-py) successfully installed. Installing the python client is as easy as:
